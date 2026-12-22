@@ -1,0 +1,12 @@
+quantity,energy_J,energy_kT,energy_ATP,note
+"Landauer bound, 1 bit",2.9666781812480147e-21,0.6931471805599453,0.03573150719419267,ideal thermodynamic floor
+"Generalized Landauer floor, p=0.90",1.5753191866452327e-21,0.368064207168497,0.018973587767812605,ideal overwrite floor
+"Simulated heat, 90% overwrite (model)",8.954640897180001e-21,2.0922,0.1078522158761413,matched finite-time model heat
+One ATP hydrolysis,8.302695335869234e-20,19.39876694237517,1.0,chemical quantum
+"Electronic memory write, low",5e-15,1168221.0509741807,60221.4076,DRAM-scale bit write
+"Electronic memory write, high",1e-11,2336442101.9483614,120442815.19999999,SCM/flash-scale upper bracket
+"Persistent rewrite, per synapse",1.6605390671738467e-12,387975338.84750336,20000000.0,biosynthetic durable change
+"Action potential, older Na+ model",3.1882350089737855e-11,7449126505.872064,384000000.0,historical transient AP term
+"Cortical signaling, per neuron per second",1.8478260869565216e-10,43173386666.43711,2225573759.1304345,updated rate-based signaling budget
+"Integrated rewrite load, per neuron/hr",1.6605390671738468e-09,387975338847.50336,20000000000.0,writing over window
+"Integrated signaling, per neuron/hr",6.652173913043478e-07,155424191999173.6,8012065532869.564,signaling over window

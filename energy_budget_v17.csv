@@ -1,0 +1,13 @@
+quantity,value
+PSD_mass_Da,1100000000.0
+PSD_growth,0.5
+amino_acids_per_synapse,5000000.0
+equivalent_300aa_proteins,16666.666666666668
+ATP_per_synapse,20000000.0
+J_per_synapse,1.6605390671738467e-12
+J_rewrite_neuron_hour,1.6605390671738468e-09
+J_signal_neuron_hour,6.652173913043479e-07
+rewrite_share,0.0024962351990195078
+ratio_synapse_to_model_heat,185438934.54139343
+sensitivity_share_min,4.9924703980390155e-05
+sensitivity_share_max,0.009984940796078031

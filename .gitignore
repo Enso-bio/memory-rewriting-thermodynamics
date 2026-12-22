@@ -1,0 +1,4 @@
+__pycache__/
+*.pyc
+runs/
+code/memory_thermo_v13_outputs/
